@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <artifactId>htmall-parent</artifactId>
+        <groupId>com.haotian</groupId>
+        <version>0.0.1-SNAPSHOT</version>
+        <relativePath>../htmall-parent</relativePath>
+    </parent>
+    <artifactId>htmall-pay</artifactId>
+    <name>htmall-pay</name>
+    <description>htmall-pay</description>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>htmall-pay-api</module>
+        <module>htmall-pay-model</module>
+        <module>htmall-pay-service</module>
+    </modules>
+</project>

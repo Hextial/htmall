@@ -1,0 +1,24 @@
+server:
+  servlet:
+    context-path: /pay
+  port: 8083
+#微服务配置
+spring:
+  application:
+    name: pay-api
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:8848
+    sentinel:
+      transport:
+        dashboard: localhost:8858
+        client-ip: 10.127.18.45
+        port: 8722
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://172.17.128.90:3306/hm-pay?serverTimezone=UTC&userUnicode=true&useSSL=false&
+    username: root
+    password: 123
+feign:
+  sentinel:
+    enabled: true

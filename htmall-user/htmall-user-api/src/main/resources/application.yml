@@ -1,0 +1,21 @@
+server:
+  servlet:
+    context-path: /user
+  port: 8084
+#微服务配置
+spring:
+  application:
+    name: user-api
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:8848
+    sentinel:
+      transport:
+        dashboard: localhost:8858
+        client-ip: 10.127.18.45
+        port: 8723
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://172.17.128.90:3306/hm-user?serverTimezone=UTC&userUnicode=true&useSSL=false&
+    username: root
+    password: 123
